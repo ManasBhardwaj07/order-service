@@ -1,0 +1,25 @@
+### Docker ###
+# Critical: Do not upload database data
+mysql/
+# Ignore logs
+*.log
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### Maven (Java Build Files) ###
+# Using ** matches target folders inside subdirectories too
+**/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+dependency-reduced-pom.xml
+
+### OS Junk ###
+.DS_Store
+Thumbs.db
